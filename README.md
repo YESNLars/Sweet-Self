@@ -36,8 +36,8 @@ Added upon for personal and share use:
 
 [![Chroxify](https://avatars.githubusercontent.com/YESNLars?v=3&s=70)](https://github.com/YESNLars) | 
 --- | 
-[YESNLars, I, have changed a few things up for personal use, but I will share it here if other people like it.
-](https://github.com/YESNLars) |
+[YESNLars](https://github.com/YESNLars) |
+I have changed a few things up for personal use, but I will share it here if other people like it.
 
 ## License
 
