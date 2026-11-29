@@ -26,11 +26,18 @@ Download using the [Github .tar.gz download](https://github.com/YESNLars/Sweet-S
 
 This theme is made by the following person and a bunch of [awesome contributors](https://github.com/Chroxify/Sweet-Mailspring/graphs/contributors).
 
+Original Creator:
+
 [![Chroxify](https://avatars.githubusercontent.com/chroxify?v=3&s=70)](https://github.com/chroxify) | 
 --- | 
 [Chroxify](https://github.com/chroxify) |
 
-YESNLars, I, have changed a few things up for personal use, but I will share it here if other people like it.
+Added upon for personal and share use:
+
+[![Chroxify](https://avatars.githubusercontent.com/YESNLars?v=3&s=70)](https://github.com/YESNLars) | 
+--- | 
+[YESNLars, I, have changed a few things up for personal use, but I will share it here if other people like it.
+](https://github.com/YESNLars) |
 
 ## License
 
