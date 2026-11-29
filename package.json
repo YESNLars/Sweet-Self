@@ -1,9 +1,9 @@
 {
-  "name": "sweet",
-  "title": "Sweet",
-  "displayName": "Sweet",
+  "name": "sweet_self",
+  "title": "SweetPyru",
+  "displayName": "Sweet_Self",
   "theme": "ui",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "A costum dark theme for Mailspring",
   "license": "MIT",
   "engines": {
