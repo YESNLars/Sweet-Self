@@ -32,7 +32,7 @@ Original Creator:
 --- | 
 [Chroxify](https://github.com/chroxify) |
 
-Added upon for personal and share use:
+Added upon for personal, preservation and share use:
 
 [![Chroxify](https://avatars.githubusercontent.com/YESNLars?v=3&s=70)](https://github.com/YESNLars) | 
 --- | 
